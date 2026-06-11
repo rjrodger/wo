@@ -17,7 +17,7 @@
   "dependencies": {
     "boom": "7.2",
     "hoek": "5.0",
-    "joi": "14.0",
+    "joi": "18.2",
     "rif": "0.3",
     "sneeze": "0.10",
     "wreck": "14.1"
